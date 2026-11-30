@@ -1,6 +1,6 @@
 # Prácticas de Fundamentos de Programación
 
-Selección de ejercicios en Python compartidos por [SxriusPro](https://github.com/SxriusPro). Cada archivo se ejecuta por separado con Python 3.
+Selección de ejercicios de Fundamentos de Programación en Python. Cada archivo se ejecuta por separado con Python 3.
 
 | Ejercicio | Comando |
 | --- | --- |
